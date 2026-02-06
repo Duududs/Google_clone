@@ -1,0 +1,42 @@
+.footer__row--country {
+  padding: 15px 30px;
+  border-bottom: 1px solid #444746;
+  font-size: 15px;
+  color: #e8e8e8;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-family: Arial, sans-serif;
+  background: #171717;
+}
+
+.footer__row--links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  background: #171717;
+  padding: 0px 20px;
+}
+
+.footer__left,
+.footer__right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footerlink {
+  padding: 15px;
+  color: #e8e8e8;
+  display: block;
+  white-space: nowrap;
+}
+
+.footerlink:hover {
+  background: rgba(255, 255, 255, 0.05);
+  text-decoration: none;
+}

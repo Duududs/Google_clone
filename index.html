@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google (Clone)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./header.css" />
+    <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="./footer.css" />
+  </head>
+
+  <body>
+    <div class="content">
+      <!--HEADER-->
+      <header class="topbar">
+        <nav class="topbar__right" aria-label="Menu do topo">
+          <a
+            class="toplink"
+            href="https://mail.google.com/"
+            target="_blank"
+            rel="noreferrer"
+            >Gmail</a
+          >
+          <a
+            class="toplink"
+            href="https://www.google.com/imghp"
+            target="_blank"
+            rel="noreferrer"
+            >Imagens</a
+          >
+          <div class="menu icon_popover">
+            <image
+              style="filter: invert(90%)"
+              src="https://ssl.gstatic.com/gb/images/bar/al-icon.png"
+              alt="menu"
+            ></image>
+            <span class="popover popover--light">Google Apps</span>
+          </div>
+          <div class="avatar_wraer icon_popover">
+            <img class="avatar" type="button" aria-label="Conta" src="img/me_duuds.png"></img>
+            <span class="popover popover--light popover--account">
+              <span class="line">Conta do Google</span>
+              <span class="line line--muted">Duardad</span>
+              <span class="line line--muted">mdudadns@gmail.com</span>
+            </span>
+          </div>
+        </nav>
+      </header>
+
+      <!--MAIN-->
+      <main class="main">
+
+        <div class="margin_logo">
+        <div class="logo"><style>.logo{max-height:92px;position:relative}.lnXdpd{max-height:100%;max-width:100%;object-fit:contain;object-position:center bottom;width:auto}</style>
+        <svg class="logo__svg" aria-label="Google" height="92" role="img" viewBox="0 0 272 92" width="272" xmlns="http://www.w3.org/2000/svg">
+        <path d="M115.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18C71.25 34.32 81.24 25 93.5 25s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44S80.99 39.2 80.99 47.18c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44zm57.74 0c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18c0-12.85 9.99-22.18 22.25-22.18s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44s-12.51 5.46-12.51 13.44c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44zm55.74-20.84v39.82c0 16.38-9.66 23.07-21.08 23.07-10.75 0-17.22-7.19-19.66-13.07l8.48-3.53c1.51 3.61 5.21 7.87 11.17 7.87 7.31 0 11.84-4.51 11.84-13v-3.19h-.34c-2.18 2.69-6.38 5.04-11.68 5.04-11.09 0-21.25-9.66-21.25-22.09 0-12.52 10.16-22.26 21.25-22.26 5.29 0 9.49 2.35 11.68 4.96h.34v-3.61h9.25zm-8.56 20.92c0-7.81-5.21-13.52-11.84-13.52-6.72 0-12.35 5.71-12.35 13.52 0 7.73 5.63 13.36 12.35 13.36 6.63 0 11.84-5.63 11.84-13.36zM225 3v65h-9.5V3h9.5zm37.02 51.48l7.56 5.04c-2.44 3.61-8.32 9.83-18.48 9.83-12.6 0-22.01-9.74-22.01-22.18 0-13.19 9.49-22.18 20.92-22.18 11.51 0 17.14 9.16 18.98 14.11l1.01 2.52-29.65 12.28c2.27 4.45 5.8 6.72 10.75 6.72 4.96 0 8.4-2.44 10.92-6.14zm-23.27-7.98l19.82-8.23c-1.09-2.77-4.37-4.7-8.23-4.7-4.95 0-11.84 4.37-11.59 12.93zM35.29 41.41V32H67c.31 1.64.47 3.58.47 5.68 0 7.06-1.93 15.79-8.15 22.01-6.05 6.3-13.78 9.66-24.02 9.66C16.32 69.35.36 53.89.36 34.91.36 15.93 16.32.47 35.3.47c10.5 0 17.98 4.12 23.6 9.49l-6.64 6.64c-4.03-3.78-9.49-6.72-16.97-6.72-13.86 0-24.7 11.17-24.7 25.03 0 13.86 10.84 25.03 24.7 25.03 8.99 0 14.11-3.61 17.39-6.89 2.66-2.66 4.41-6.46 5.1-11.65l-22.49.01z" fill="#FFF"></path>
+      </svg>
+        </div>
+        </div>
+
+        <!--SEARCH-->
+        
+        <section class="search" aria-label="Pesquisa">
+          <form id="searchForm" class="search__form" autocomplete="off">
+            <div class="searchbar" role="search">
+              <div class="icon_searchbar icon_popover">
+                <svg
+                  class="searchbar__icon"
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox="0 -960 960 960"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M434.5-434.5H191.87v-91H434.5v-242.63h91v242.63h242.63v91H525.5v242.63h-91V-434.5Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span class="popover">Fazer upload de arquivos ou imagens</span>
+              </div>
+
+              <label class="sr-only" for="q">Pesquisar</label>
+              <input
+                id="q"
+                name="q"
+                class="searchbar__input"
+                type="text"
+                aria-label="Pesquisar"
+              />
+
+              <!-- RIGHT-->
+              <div class="searchbar__actions">
+                <div class="icons_right">
+                <span class="icon_popover">
+                  <svg
+                    aria-hidden="true"
+                    height="24px"
+                    viewBox="0 -960 960 960"
+                    width="24px"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      fill="#bfbfbf"
+                      d="M160-200q-33 0-56.5-23.5T80-280v-400q0-33 23.5-56.5T160-760h640q33 0 56.5 23.5T880-680v400q0 33-23.5 56.5T800-200H160Zm160-120h320v-80H320v80ZM200-440h80v-80h-80v80Zm120 0h80v-80h-80v80Zm120 0h80v-80h-80v80Zm120 0h80v-80h-80v80Zm120 0h80v-80h-80v80ZM200-560h80v-80h-80v80Zm120 0h80v-80h-80v80Zm120 0h80v-80h-80v80Zm120 0h80v-80h-80v80Zm120 0h80v-80h-80v80Z"
+                    ></path>
+                  </svg>
+                  <span class="popover">Ferramentas de inserção de texto</span>
+                </span>
+                <span class="icon_popover">
+                  <svg
+                    class="btnsvg"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 -960 960 960"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      fill="#bfbfbf"
+                      d="M480-400q-50 0-85-35t-35-85v-240q0-50 35-85t85-35q50 0 85 35t35 85v240q0 50-35 85t-85 35Zm-40 280v-123q-104-14-172-93t-68-184h80q0 83 58.5 141.5T480-320q83 0 141.5-58.5T680-520h80q0 105-68 184t-172 93v123h-80Z"
+                    ></path>
+                  </svg>
+                  <span class="popover">Pesquisa por voz</span>
+                </span>
+                <span class="icon_popover">
+                  <svg
+                    class="btnsvg"
+                    aria-hidden="true"
+                    focusable="false"
+                    viewBox="0 -960 960 960"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      fill="#bfbfbf"
+                      d="M480-320q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35Zm240 160q-33 0-56.5-23.5T640-240q0-33 23.5-56.5T720-320q33 0 56.5 23.5T800-240q0 33-23.5 56.5T720-160Zm-440 40q-66 0-113-47t-47-113v-80h80v80q0 33 23.5 56.5T280-200h200v80H280Zm480-320v-160q0-33-23.5-56.5T680-680H280q-33 0-56.5 23.5T200-600v120h-80v-120q0-66 47-113t113-47h80l40-80h160l40 80h80q66 0 113 47t47 113v160h-80Z"
+                    ></path>
+                  </svg>
+                  <span class="popover">Pesquisa por imagem</span>
+                </span>
+                </div>
+
+                <button
+                  class="chip"
+                  type="button"
+                  aria-label="Modo IA"
+                  id="btnIA"
+                  
+                >
+                  <span class="chip__spark" aria-hidden="true"
+                    ><svg
+                      focusable="false"
+                      aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg"
+                      enable-background="new 0 0 24 24"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      width="20"
+                    >
+                      <g><rect fill="none" height="24" width="24"></rect></g>
+                      <g>
+                        <g>
+                          <path
+                            d="M17.5 12c0-3.04 2.46-5.5 5.5-5.5-3.04 0-5.5-2.46-5.5-5.5 0 3.04-2.46 5.5-5.5 5.5 3.04 0 5.5 2.46 5.5 5.5z"
+                          ></path>
+                          <path
+                            d="M15.65 11.58c.18-.5.27-1.03.31-1.58h-2c-.1 1.03-.51 1.93-1.27 2.69-.88.87-1.94 1.31-3.19 1.31C7.03 14 5 12.07 5 9.5 5 7.03 6.93 5 9.5 5c.46 0 .89.08 1.3.2l1.56-1.56C11.5 3.22 10.55 3 9.5 3 5.85 3 3 5.85 3 9.5S5.85 16 9.5 16c.56 0 2.26-.06 3.8-1.3l6.3 6.3 1.4-1.4-6.3-6.3c.4-.5.72-1.08.95-1.72z"
+                          ></path>
+                        </g>
+                      </g></svg
+                  ></span>
+                  <span style="font-weight: 500">Modo IA</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="buttons">
+              <button class="btn" type="submit">Pesquisa Google</button>
+              <button class="btn" id="luckyBtn" type="button">
+                Estou com sorte
+              </button>
+            </div>
+          </form>
+          <p class="hint">
+            <span class="hint__icon">
+              <img src="img/icon-search.png" alt="" aria-hidden="true" />
+            </span>
+
+            <span class="hint__text">
+              Ideias de look?
+              <a class="hint__link" href="#">Teste makes e penteados de Carnaval com o Gemini</a>
+              <span aria-hidden="true">&#10024;</span>
+            </span>
+          </p>
+        </section>
+      </main>
+
+      <!--FOOTER-->
+      <footer role="contentinfo">
+        <div class="footer__row--country">Brasil</div>
+
+        <div class="footer__row--links">
+          <nav class="footer__left" aria-label="Links institucionais">
+            <a class="footerlink" href="#">Sobre</a>
+            <a class="footerlink" href="#">Publicidade</a>
+            <a class="footerlink" href="#">Negócios</a>
+            <a class="footerlink" href="#">Como funciona a Pesquisa</a>
+          </nav>
+
+          <nav class="footer__right" aria-label="Configurações e políticas">
+            <a class="footerlink" href="#">Privacidade</a>
+            <a class="footerlink" href="#">Termos</a>
+            <a class="footerlink" href="#">Configurações</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
